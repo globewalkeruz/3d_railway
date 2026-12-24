@@ -1,0 +1,6 @@
+{
+  "name": "EP3D 3D Railway & Station Explorer",
+  "description": "Interactive 3D broad-gauge railway system built to EP3D / 62-382 factory specifications, featuring inspectable Head, Motor, and Trailer cars, plug-sliding door animations, SVN passenger-counting architecture, walkable station interiors, and guided tours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
